@@ -38,8 +38,9 @@ Full tables: [`results/SUMMARY.md`](results/SUMMARY.md). Per-item outputs and ma
    0–5 points. These models are post-trained, not just compressed.
 5. **The "fewer tokens" claim holds at 2B only.** Bonsai 2B writes 37 % fewer tokens than Qwen 2B and
    truncates or loops about half as often. At 4B both write ~328 tokens.
-6. **Bonsai 9B is the least restrained tool caller** (79.6 % irrelevance vs 83–90 % elsewhere),
-   consistent with reports of unrequested actions.
+6. **Bonsai 9B is the least restrained of the three Bonsai sizes** (79.6 % irrelevance vs 85.4 % at
+   2B and 83.3 % at 4B), consistent with reports of unrequested actions. The lowest of all five is
+   Qwen3.5 2B Q8_0 at 73.8 %, so this is not specific to ternary weights.
 7. **Laptop thermals move energy and speed, not accuracy.** Reruns reproduced every accuracy number
    exactly. A throttled run used ~28 % less energy per item than an unthrottled one, so every
    experiment now starts from ≤ 60 °C and clocks and temperature are logged.
